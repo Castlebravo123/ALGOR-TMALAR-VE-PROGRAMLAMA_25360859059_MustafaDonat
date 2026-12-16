@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1797401272 source:c:\users\musta\onedrive\belgeler\c kod\proje_odev_3\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
